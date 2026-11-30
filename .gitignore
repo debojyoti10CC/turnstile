@@ -17,3 +17,5 @@ packages/adversary/report.json
 Thumbs.db
 .env.local
 *.log
+.vscode/
+.idea/
